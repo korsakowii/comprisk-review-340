@@ -1,0 +1,7 @@
+cwd=<comprisk-run>
+command= env R_LIBS_USER=<comprisk-run>/r-lib wheel-arm/bin/python archive/gray_precision.py archive/inputs/gray-control.csv
+replay n 18 ids [151, 152, 153, 154, 163, 164, 165, 166, 323, 324, 325, 326, 327, 329, 330, 347, 349, 350]
+cause=1, df=1, Python stat/p=[8.311638610484472, 0.003939183691069975], R stat/p=[8.311638610484472, 0.003939183691069936], absolute errors=[0.0, 3.903127820947816e-17]
+cause=2, df=1, Python stat/p=[0.479426972289803, 0.48868198932210716], R stat/p=[0.47942697228980247, 0.4886819893221074], absolute errors=[5.551115123125783e-16, 2.220446049250313e-16]
+
+exit=0

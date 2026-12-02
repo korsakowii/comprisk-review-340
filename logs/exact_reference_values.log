@@ -1,0 +1,10 @@
+cwd=<comprisk-run>
+command= wheel-venv/bin/python archive/oracle.py
+AJ 1 0 1/6 5/6
+AJ 2 1/6 1/3 1/2
+AJ 4 5/12 1/3 1/4
+AJ 5 5/12 1/3 1/4
+four AUC 2/3 Brier 107/400 0.2675
+five AUC 3/4 Brier 28/125 0.224
+
+exit=0

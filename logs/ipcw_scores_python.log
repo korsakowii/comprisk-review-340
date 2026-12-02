@@ -1,0 +1,14 @@
+cwd=<comprisk-run>
+command= wheel-arm/bin/python archive/b.py
+four AUC/Brier actual [0.6666666666666666, 0.2675]
+expected [0.6666666666666666, 0.2675] signed error [0.0, 0.0]
+five AUC/Brier actual [0.75, 0.22400000000000003]
+expected [0.75, 0.224] signed error [0.0, 2.7755575615628914e-17]
+five-change-E AUC/Brier actual [0.75, 0.22400000000000003]
+expected [0.75, 0.224] signed error [0.0, 2.7755575615628914e-17]
+constant AUC/Brier actual [0.5, 0.25]
+expected [0.5, 0.25] signed error [0.0, 0.0]
+no-cases AUC/Brier actual [nan, 0.3175]
+no-controls AUC/Brier actual [nan, 0.3675]
+
+exit=0

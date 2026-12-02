@@ -1,0 +1,76 @@
+cwd=<comprisk-run>
+command= env R_LIBS_USER=<comprisk-run>/r-lib Rscript --vanilla archive/cox_tie_control.R archive/inputs
+$cohort
+[1] "continuous"
+
+$cause
+[1] 1
+
+$breslow
+                  x 
+0.62291901218800283 
+
+$efron
+                  x 
+0.62291901218800283 
+
+$difference
+x 
+0 
+
+$cohort
+[1] "continuous"
+
+$cause
+[1] 2
+
+$breslow
+                   x 
+-0.42759252862918057 
+
+$efron
+                   x 
+-0.42759252862918057 
+
+$difference
+x 
+0 
+
+$cohort
+[1] "tied"
+
+$cause
+[1] 1
+
+$breslow
+                 x 
+0.6132066850138993 
+
+$efron
+                  x 
+0.62594846507538382 
+
+$difference
+                  x 
+0.01274178006148452 
+
+$cohort
+[1] "tied"
+
+$cause
+[1] 2
+
+$breslow
+                   x 
+-0.43479813072697415 
+
+$efron
+                   x 
+-0.43730880177148612 
+
+$difference
+                     x 
+-0.0025106710445119695 
+
+
+exit=0

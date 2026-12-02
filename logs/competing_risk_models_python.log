@@ -1,0 +1,51 @@
+cwd=<comprisk-run>
+command= wheel-arm/bin/python archive/c.py
+<comprisk-run>/archive/c.py:15: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  rows = pd.read_csv(inputs / f"c-{cohort}.csv", float_precision="round_trip")
+<comprisk-run>/archive/c.py:15: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  rows = pd.read_csv(inputs / f"c-{cohort}.csv", float_precision="round_trip")
+cohort,cause,model,term,value,converged,iterations
+continuous,1,Fine-Gray,beta,0.6774219244903434,True,2
+continuous,1,Fine-Gray,x=0 t=1,0.10163852987617605,True,2
+continuous,1,Fine-Gray,x=0 t=3,0.28993327054369944,True,2
+continuous,1,Fine-Gray,x=0 t=5,0.4019190096665305,True,2
+continuous,1,Fine-Gray,x=1 t=1,0.19024289021073038,True,2
+continuous,1,Fine-Gray,x=1 t=3,0.49038938429691403,True,2
+continuous,1,Fine-Gray,x=1 t=5,0.6365153337912304,True,2
+continuous,1,Cox,beta,0.6229190121879968,True,3
+continuous,1,Gray,stat,26.107608297836226,,
+continuous,1,Gray,df,1,,
+continuous,1,Gray,p,3.2290911424199296e-07,,
+continuous,1,Gray swapped,stat,26.107608297836226,,
+continuous,1,Gray swapped,df,1,,
+continuous,1,Gray swapped,p,3.2290911424199296e-07,,
+continuous,2,Fine-Gray,beta,-0.8179376007001607,True,3
+continuous,2,Fine-Gray,x=0 t=1,0.06771631334516537,True,3
+continuous,2,Fine-Gray,x=0 t=3,0.14562886831788358,True,3
+continuous,2,Fine-Gray,x=0 t=5,0.2507546684080675,True,3
+continuous,2,Fine-Gray,x=1 t=1,0.030472073238803632,True,3
+continuous,2,Fine-Gray,x=1 t=3,0.06710485879087391,True,3
+continuous,2,Fine-Gray,x=1 t=5,0.11962751908346114,True,3
+continuous,2,Cox,beta,-0.4275925286291807,True,3
+continuous,2,Gray,stat,12.806273493460191,,
+continuous,2,Gray,df,1,,
+continuous,2,Gray,p,0.0003454589832178867,,
+continuous,2,Gray swapped,stat,12.806273493460191,,
+continuous,2,Gray swapped,df,1,,
+continuous,2,Gray swapped,p,0.0003454589832178867,,
+tied,1,Cox,beta,0.6132066850138969,True,3
+tied,1,Gray,stat,26.676984427617516,,
+tied,1,Gray,df,1,,
+tied,1,Gray,p,2.4046886110487637e-07,,
+tied,1,Gray swapped,stat,26.676984427617526,,
+tied,1,Gray swapped,df,1,,
+tied,1,Gray swapped,p,2.4046886110487505e-07,,
+tied,2,Cox,beta,-0.434798130726974,True,3
+tied,2,Gray,stat,13.070186007925892,,
+tied,2,Gray,df,1,,
+tied,2,Gray,p,0.0003000333372047238,,
+tied,2,Gray swapped,stat,13.070186007925885,,
+tied,2,Gray swapped,df,1,,
+tied,2,Gray swapped,p,0.00030003333720472514,,
+
+exit=0

@@ -1,0 +1,47 @@
+cwd=<comprisk-run>
+command= env R_LIBS_USER=<comprisk-run>/r-lib Rscript --vanilla archive/c.R archive/inputs
+cohort,cause,model,term,value,converged,iterations
+continuous,1,Fine-Gray,beta,0.67742192449034289,TRUE,
+continuous,1,Fine-Gray,x=0 t=1,0.10163852987617605,TRUE,
+continuous,1,Fine-Gray,x=0 t=3,0.28993327054369944,TRUE,
+continuous,1,Fine-Gray,x=0 t=5,0.40191900966653027,TRUE,
+continuous,1,Fine-Gray,x=1 t=1,0.19024289021073049,TRUE,
+continuous,1,Fine-Gray,x=1 t=3,0.49038938429691381,TRUE,
+continuous,1,Fine-Gray,x=1 t=5,0.63651533379122993,TRUE,
+continuous,1,Cox,beta,0.62291901218800283,,3
+continuous,1,Gray,stat,26.107608297836535,,
+continuous,1,Gray,df,1,,
+continuous,1,Gray,p,3.2290911422538926e-07,,
+continuous,1,Gray swapped,stat,26.107608297835998,,
+continuous,1,Gray swapped,df,1,,
+continuous,1,Gray swapped,p,3.2290911422538926e-07,,
+continuous,2,Fine-Gray,beta,-0.81793760070016108,TRUE,
+continuous,2,Fine-Gray,x=0 t=1,0.067716313345165369,TRUE,
+continuous,2,Fine-Gray,x=0 t=3,0.14562886831788358,TRUE,
+continuous,2,Fine-Gray,x=0 t=5,0.25075466840806737,TRUE,
+continuous,2,Fine-Gray,x=1 t=1,0.030472073238803632,TRUE,
+continuous,2,Fine-Gray,x=1 t=3,0.0671048587908738,TRUE,
+continuous,2,Fine-Gray,x=1 t=5,0.11962751908346092,TRUE,
+continuous,2,Cox,beta,-0.42759252862918057,,3
+continuous,2,Gray,stat,12.806273493460081,,
+continuous,2,Gray,df,1,,
+continuous,2,Gray,p,0.00034545898321791668,,
+continuous,2,Gray swapped,stat,12.806273493460152,,
+continuous,2,Gray swapped,df,1,,
+continuous,2,Gray swapped,p,0.00034545898321791668,,
+tied,1,Cox,beta,0.6132066850138993,,3
+tied,1,Gray,stat,26.676984427616823,,
+tied,1,Gray,df,1,,
+tied,1,Gray,p,2.4046886115680621e-07,,
+tied,1,Gray swapped,stat,26.676984427617189,,
+tied,1,Gray swapped,df,1,,
+tied,1,Gray swapped,p,2.4046886115680621e-07,,
+tied,2,Cox,beta,-0.43479813072697415,,3
+tied,2,Gray,stat,13.070186007926036,,
+tied,2,Gray,df,1,,
+tied,2,Gray,p,0.00030003333720474146,,
+tied,2,Gray swapped,stat,13.070186007925882,,
+tied,2,Gray swapped,df,1,,
+tied,2,Gray swapped,p,0.00030003333720474146,,
+
+exit=0

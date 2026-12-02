@@ -1,0 +1,38 @@
+cwd=<comprisk-source>
+command= <comprisk-run>/source-arm/bin/python -m pytest -vv tests/test_smoke.py
+============================= test session starts ==============================
+platform darwin -- Python 3.11.13, pytest-9.1.1, pluggy-1.6.0 -- <comprisk-run>/source-arm/bin/python
+cachedir: .pytest_cache
+hypothesis profile 'default'
+rootdir: <comprisk-source>
+configfile: pyproject.toml
+plugins: cov-7.1.0, hypothesis-6.165.2
+collecting ... collected 2 items
+
+tests/test_smoke.py::test_package_imports PASSED                         [ 50%]
+tests/test_smoke.py::test_version_matches_expected FAILED                [100%]
+
+=================================== FAILURES ===================================
+________________________ test_version_matches_expected _________________________
+
+    def test_version_matches_expected():
+        # Pinned to the current release version. Bump when releasing.
+>       assert comprisk.__version__ == "0.7.0"
+E       AssertionError: assert '0.8.0' == '0.7.0'
+E         
+E         - 0.7.0
+E         ?   ^
+E         + 0.8.0
+E         ?   ^
+
+tests/test_smoke.py:12: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_smoke.py::test_version_matches_expected - AssertionError: assert '0.8.0' == '0.7.0'
+  
+  - 0.7.0
+  ?   ^
+  + 0.8.0
+  ?   ^
+========================= 1 failed, 1 passed in 0.10s ==========================
+
+exit=1

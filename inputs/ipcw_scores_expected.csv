@@ -1,0 +1,5 @@
+case,AUC,Brier
+four,2/3,0.2675
+five,3/4,0.224
+five-change-E,3/4,0.224
+constant,1/2,0.25
