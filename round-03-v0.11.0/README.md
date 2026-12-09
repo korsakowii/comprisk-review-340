@@ -1,5 +1,7 @@
 # Round 03 · comprisk 0.11.0
 
+[Published follow-up review on pyOpenSci #340](https://github.com/pyOpenSci/software-submission/issues/340#issuecomment-7541293629) · [Evidence snapshot used in the review](https://github.com/korsakowii/comprisk-review-340/tree/a11bbd3368258c61aff0f88facbbcff0f554dc55/round-03-v0.11.0)
+
 | Finding | Observed in the fixture | Reproduction |
 |---|---|---|
 | MCP and SCAD variable selection | At λ = 0.03, comparing coordinate candidates changes the coefficient from 0 to 0.373 and lowers the objective. At λ = 0.30 both fits give zero. | [40-person cohort and objective check](low-curvature-mcp-scad.md) |
