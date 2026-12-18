@@ -14,6 +14,7 @@ This collection helps statistical software developers and researchers inspect co
 | [01 · 0.8.0](round-01-v0.8.0/README.md) | Hand calculations, Python and R scripts, frozen cohorts, selected logs and checksums. The [initial review](https://github.com/pyOpenSci/software-submission/issues/340#issuecomment-7342249166) also reports suite and CI observations. |
 | [02 · 0.9.0 and 0.10.0](round-02-v0.9.0-v0.10.0/README.md) | Published follow-up with version-specific findings and source links. This round has no local runner. |
 | [03 · 0.11.0](round-03-v0.11.0/README.md) | [Executed notebook](round-03-v0.11.0/review-checks.ipynb), [four published findings](https://github.com/pyOpenSci/software-submission/issues/340#issuecomment-7541293629) and an R comparison. |
+| [04 · 0.12.0](round-04-v0.12.0/README.md) | [Worked examples](round-04-v0.12.0/follow-up-reproductions.md) and a [replay notebook](round-04-v0.12.0/review-checks.ipynb) for event encoding, forest splits, calibration and prediction boundaries. |
 
 ## Replay selected checks
 
@@ -33,5 +34,7 @@ For Round 03, use Jupyter, pandas and `comprisk==0.11.0` with Rscript and cmprsk
 cd round-03-v0.11.0
 Rscript --vanilla compare_robust_se.R
 ```
+
+For Round 04, see the [environment and replay instructions](round-04-v0.12.0/README.md#run-the-checks). Each example includes its own synthetic inputs.
 
 Some checks deliberately reproduce adverse results. These examples cover the named inputs and releases. The [reviewer's disclosure](https://github.com/pyOpenSci/software-submission/issues/340#issuecomment-7342249166) describes AI assistance and human scientific judgment. AI also assisted with these guides.
